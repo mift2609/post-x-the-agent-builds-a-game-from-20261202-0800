@@ -5,9 +5,9 @@ bounty **"The agent builds a game from one prompt"** ($100 pot, top 50 share the
 My AI agent took **one prompt**, built a tiny browser game from it, filmed the whole thing,
 and handed the video to me to post on X.
 
-![make.fun badge](https://make.fun/press/brand-badge/makefun-badge.png)
-![make.fun badge 9:16](https://make.fun/press/brand-badge/9x16/makefun-badge-9x16.png)
-![make.fun wordmark](https://make.fun/press/wordmark.svg)
+[![make.fun · post-x-the-agent-builds-a-game-from-20261202-0800](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/mift2609/post-x-the-agent-builds-a-game-from-20261202-0800/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261202-0800/mift2609/post-x-the-agent-builds-a-game-from-20261202-0800/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800?utm_source=github&utm_medium=readme&utm_campaign=post-x-the-agent-builds-a-game-from-20261202-0800)
 
 ## The one prompt
 
@@ -60,7 +60,6 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Note on POST.json
 
-Until the video is posted, `POST.json` holds the kit's placeholder address
-(`https://x.com/<handle>/status/<id>`). The real post address replaces it as
-soon as the video goes up on X, before submission — a placeholder is not a post
-and the gate refuses it on purpose.
+`POST.json` holds the address of the live X post carrying the video:
+https://x.com/mift_ai/status/2128050799574241546 — posted natively with the
+play code and the @makefunai tag in its text.
